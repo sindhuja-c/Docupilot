@@ -1,0 +1,24 @@
+# Web Backend & Validation
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+python-multipart>=0.0.12,<1.0.0
+
+# Frontend UI
+streamlit>=1.40.0,<2.0.0
+requests>=2.32.0,<3.0.0
+
+# AI, Text Splitting & Embeddings
+google-genai>=1.0.0,<4.0.0
+langchain-text-splitters>=0.3.2,<2.0.0
+sentence-transformers>=3.2.0,<6.0.0
+
+# PDF Processing & Vector Database
+pymupdf>=1.24.10,<2.0.0
+chromadb>=0.5.20,<2.0.0
+
+# HTTP Client & Testing
+httpx>=0.27.0,<1.0.0
+pytest>=8.3.0,<10.0.0

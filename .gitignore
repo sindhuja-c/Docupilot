@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Application Data & Databases
+data/uploads/*
+!data/uploads/.gitkeep
+data/samples/*.pdf
+database/chroma_db/*
+!database/chroma_db/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Testing & Caches
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
